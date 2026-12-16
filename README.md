@@ -20,13 +20,14 @@ After GitHub Pages deployment completes, visit:
 
 https://tung07.github.io/bebras-adventure/
 
-## Learning design references
+## Research and learning design references
 
-I reviewed public Bebras material to guide the target age range, skills, difficulty progression, and task formats. The questions and mini-games in this repository are **newly written practice content**; they are not copied from official Bebras tasks.
+I reviewed public Bebras materials to guide the age level, skill coverage, task formats, and difficulty progression. The app's puzzles and mini-games are **newly written practice content**, not copied task statements or answer keys.
 
-- [USA Bebras Computing Challenge](https://bebraschallenge.org/): identifies the Kits group for ages 6–8 and describes computational-thinking skills such as algorithm design, pattern recognition, generalization, and abstraction.
-- [USA Bebras sample task examples](https://bebraschallenge.org/examples/): examples of the style and structure of official challenge tasks.
-- [Bebras practice challenges](https://challenge.bebraschallenge.org/?action=user_competitions): lists practice challenge groups, including Kits (age 6–8).
+- [USA Bebras Computing Challenge](https://bebraschallenge.org/): describes the Kits group for ages 6–8 and skills such as algorithm design, pattern recognition, generalization, and abstraction.
+- [International Bebras — Task Examples](https://www.bebras.org/task-examples): includes a pre-primary task group for ages 5–8, useful for early-primary task design.
+- [International Bebras — Structure of a Challenge](https://www.bebras.org/structure-of-a-challenge): describes multiple-choice and interactive task formats and the pre-primary age group.
+- [Bebras 2024 — Primary years 1–2 (ages 6–8)](https://bebras.ehu.eus/Bebras2024/web/bebras2024-1-2primaria_en.html): an archive of ten tasks with explanations for the youngest primary group. It informed the range of activity ideas, such as patterns, routes/maps, and ordering.
 
 ## Progress and privacy
 
