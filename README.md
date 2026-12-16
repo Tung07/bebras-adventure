@@ -7,7 +7,7 @@ A responsive, browser-based computational-thinking practice game designed for ea
 - **45 original multiple-choice puzzles** across patterns, algorithms, logic, sorting, spatial reasoning, debugging, and abstraction.
 - **Sequence Workshop:** arrange everyday steps in a sensible order.
 - **Robot Maze:** guide Benny through three small mazes, avoiding obstacles and planning a route.
-- Hints, explanations, simple stars, category progress, and a parent corner.
+- Hints, explanations, stars, category progress, and a parent corner.
 - Responsive layout for phones, tablets, laptops, and desktop browsers.
 
 ## Run locally
@@ -22,12 +22,11 @@ https://tung07.github.io/bebras-adventure/
 
 ## Learning design references
 
-The question bank and mini-games are **independently written practice content**. The sources below informed the target age range, computational-thinking skills, and activity formats; this project does not reproduce official Bebras task statements or answer keys.
+I reviewed public Bebras material to guide the target age range, skills, difficulty progression, and task formats. The questions and mini-games in this repository are **newly written practice content**; they are not copied from official Bebras tasks.
 
-- [USA Bebras Computing Challenge](https://bebraschallenge.org/): defines the Kits group for ages 6–8 and describes skills such as algorithm design, pattern recognition, generalisation, and abstraction.
-- [International Bebras — Task Examples](https://www.bebras.org/task-examples): provides age-grouped task examples, including pre-primary examples for ages 5–8.
-- [International Bebras — Structure of a Challenge](https://www.bebras.org/structure-of-a-challenge): describes multiple-choice and interactive task formats and age groupings.
-- [International Bebras — What is a Bebras task?](https://www.bebras.org/what-is-bebras-task): describes short, understandable, engaging computational-thinking tasks.
+- [USA Bebras Computing Challenge](https://bebraschallenge.org/): identifies the Kits group for ages 6–8 and describes computational-thinking skills such as algorithm design, pattern recognition, generalization, and abstraction.
+- [USA Bebras sample task examples](https://bebraschallenge.org/examples/): examples of the style and structure of official challenge tasks.
+- [Bebras practice challenges](https://challenge.bebraschallenge.org/?action=user_competitions): lists practice challenge groups, including Kits (age 6–8).
 
 ## Progress and privacy
 
